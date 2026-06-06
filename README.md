@@ -35,6 +35,19 @@ jacks-bullet/
 | **Project Log** | Por projeto | Descrição, tarefas e backlog |
 | **Collections** | Sob demanda | Listas avulsas de qualquer tema |
 
+## Plugin
+
+O Jacks Bullet tem um plugin oficial que cria os logs automaticamente, com onboarding guiado e ribbon button.
+
+→ **[obsidian-jacks-bullet](https://github.com/jackemerick/obsidian-jacks-bullet)**
+
+### Instalação do plugin (manual, até aprovação no diretório oficial)
+
+1. Baixe `main.js`, `manifest.json` e `styles.css` do [último release](https://github.com/jackemerick/obsidian-jacks-bullet/releases/latest)
+2. Crie a pasta `.obsidian/plugins/jacks-bullet/` no seu vault
+3. Copie os 3 arquivos para essa pasta
+4. Recarregue o Obsidian → Settings → Community plugins → ative **Jacks Bullet**
+
 ## Como usar
 
 Veja o guia completo em [jackemerick.com.br/jacks-bullet](https://jackemerick.com.br/jacks-bullet).
@@ -43,8 +56,8 @@ Veja o guia completo em [jackemerick.com.br/jacks-bullet](https://jackemerick.co
 
 1. Clone ou baixe este repositório
 2. Abra a pasta como vault no Obsidian
-3. Abra `INDEX.md` para começar
-4. Copie os templates de `_templates/` para criar novos logs
+3. Instale o plugin (instruções acima)
+4. O onboarding abre automaticamente na primeira vez
 
 ### Symbols (legenda de marcadores)
 
