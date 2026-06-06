@@ -1,19 +1,19 @@
-# Collection — {{nome-da-lista}}
+# Collection — {{collection-name}}
 
-**Criada em:** {{data}}
-**Tema:** {{tema}}
-
----
-
-> Descreva em uma linha o que você coleciona aqui.
+**Created:** {{date}}
+**Topic:** {{topic}}
 
 ---
 
-## Lista
-
-- 
-- 
+> Describe in one line what you collect here.
 
 ---
 
-*← [[INDEX|Dashboard]]*
+## List
+
+-
+-
+
+---
+
+*← [[../INDEX|Dashboard]]*

@@ -1,93 +1,56 @@
-# Log Mensal — {{mes-nome}} {{ano}}
+# Monthly Log — {{month-name}} {{year}}
 
-← [[logs/monthly/{{ano}}-{{mes-anterior}}|← Mês anterior]] | [[logs/monthly/{{ano}}-{{mes-seguinte}}|Próximo mês →]]
+← [[{{prev-month}}|← Previous Month]] | [[{{next-month}}|Next Month →]]
 
 ---
 
-## Calendário de Eventos
+## Event Calendar
 
-> Lista de datas com os principais eventos do mês.
-
-| Data | Evento |
+| Date | Event |
 |---|---|
-| {{ano}}-{{mes}}-01 | |
-| {{ano}}-{{mes}}-02 | |
-| {{ano}}-{{mes}}-03 | |
-| {{ano}}-{{mes}}-04 | |
-| {{ano}}-{{mes}}-05 | |
-| {{ano}}-{{mes}}-06 | |
-| {{ano}}-{{mes}}-07 | |
-| {{ano}}-{{mes}}-08 | |
-| {{ano}}-{{mes}}-09 | |
-| {{ano}}-{{mes}}-10 | |
-| {{ano}}-{{mes}}-11 | |
-| {{ano}}-{{mes}}-12 | |
-| {{ano}}-{{mes}}-13 | |
-| {{ano}}-{{mes}}-14 | |
-| {{ano}}-{{mes}}-15 | |
-| {{ano}}-{{mes}}-16 | |
-| {{ano}}-{{mes}}-17 | |
-| {{ano}}-{{mes}}-18 | |
-| {{ano}}-{{mes}}-19 | |
-| {{ano}}-{{mes}}-20 | |
-| {{ano}}-{{mes}}-21 | |
-| {{ano}}-{{mes}}-22 | |
-| {{ano}}-{{mes}}-23 | |
-| {{ano}}-{{mes}}-24 | |
-| {{ano}}-{{mes}}-25 | |
-| {{ano}}-{{mes}}-26 | |
-| {{ano}}-{{mes}}-27 | |
-| {{ano}}-{{mes}}-28 | |
-| {{ano}}-{{mes}}-29 | |
-| {{ano}}-{{mes}}-30 | |
-| {{ano}}-{{mes}}-31 | |
+| {{year}}-{{month}}-01 | |
+| {{year}}-{{month}}-02 | |
+| {{year}}-{{month}}-03 | |
+| ... | |
 
 ---
 
-## Tarefas e Projetos do Mês
+## Tasks & Projects This Month
 
-> O que você quer acompanhar/avançar este mês. Projetos com link direto.
+- [ ]
+- [ ]
 
-- [ ] 
-- [ ] 
+### Active Projects
 
-### Projetos ativos este mês
-
-- [[logs/projects/|]]
+- [[../../projects/|]]
 
 ---
 
-## Hábitos e Métricas
+## Habits & Metrics
 
-> Métricas que você quer acompanhar no mês (ex: exercício, leitura, receita).
-
-| Hábito / Métrica | Meta | Resultado |
+| Habit / Metric | Goal | Result |
 |---|---|---|
 | | | |
 
 ---
 
-## Migrado do mês anterior
+## Migrated from Previous Month
 
-> Tarefas pendentes de [[logs/monthly/{{ano}}-{{mes-anterior}}|{{mes-anterior-nome}}]] que ainda fazem sentido.
-
-- [ ] 
+- [ ]
 
 ---
 
-## Revisão do Mês
+## Monthly Review
 
-> Preencha no último dia ou nos primeiros dias do próximo mês.
+**What worked well?**
+-
 
-**O que funcionou bem?**
-- 
+**What didn't work?**
+-
 
-**O que não funcionou?**
-- 
-
-**O que preciso mudar ou ajustar?**
-- 
+**What should I change?**
+-
 
 ---
 
-*← [[INDEX|Dashboard]] | [[logs/future/{{ano}}-future|Future Log {{ano}}]]*
+*← [[../../INDEX|Dashboard]] | [[../../future/{{year}}-future|Future Log {{year}}]]*

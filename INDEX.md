@@ -1,51 +1,48 @@
 # Jacks Bullet — Dashboard
 
-> Comece aqui. Este é seu ponto de entrada para todo o vault.
+> Start here. This is your entry point to the entire vault.
 
 ---
 
-## Logs Rápidos
+## Quick Access
 
-- [[logs/future/{{ano}}-future|Future Log {{ano}}]]
-- [[logs/monthly/{{ano}}-{{mes}}|Log Mensal — {{mes-nome}} {{ano}}]]
-- [[logs/daily/{{ano}}-{{mes}}/{{data}}|Log de Hoje — {{data}}]]
+- [[logs/future/{{year}}-future|Future Log {{year}}]]
+- [[logs/monthly/{{year}}-{{month}}|Monthly Log — {{month-name}} {{year}}]]
+- [[logs/daily/{{year}}-{{month}}/{{date}}|Today — {{date}}]]
+- [[recurring|Recurring Tasks]]
 
 ---
 
-## Projetos Ativos
+## Active Projects
 
-> Liste aqui seus projetos em andamento com link direto.
+> Link your active projects here.
 
-- 
+-
 
 ---
 
 ## Collections
 
-> Listas avulsas que não são projeto nem log.
-
-- 
+-
 
 ---
 
-## Navegação por período
+## Browse by Month
 
-### {{ano}}
-
-| Mês | Link |
+| Month | Link |
 |---|---|
-| Janeiro | [[logs/monthly/{{ano}}-01]] |
-| Fevereiro | [[logs/monthly/{{ano}}-02]] |
-| Março | [[logs/monthly/{{ano}}-03]] |
-| Abril | [[logs/monthly/{{ano}}-04]] |
-| Maio | [[logs/monthly/{{ano}}-05]] |
-| Junho | [[logs/monthly/{{ano}}-06]] |
-| Julho | [[logs/monthly/{{ano}}-07]] |
-| Agosto | [[logs/monthly/{{ano}}-08]] |
-| Setembro | [[logs/monthly/{{ano}}-09]] |
-| Outubro | [[logs/monthly/{{ano}}-10]] |
-| Novembro | [[logs/monthly/{{ano}}-11]] |
-| Dezembro | [[logs/monthly/{{ano}}-12]] |
+| January | [[logs/monthly/{{year}}-01]] |
+| February | [[logs/monthly/{{year}}-02]] |
+| March | [[logs/monthly/{{year}}-03]] |
+| April | [[logs/monthly/{{year}}-04]] |
+| May | [[logs/monthly/{{year}}-05]] |
+| June | [[logs/monthly/{{year}}-06]] |
+| July | [[logs/monthly/{{year}}-07]] |
+| August | [[logs/monthly/{{year}}-08]] |
+| September | [[logs/monthly/{{year}}-09]] |
+| October | [[logs/monthly/{{year}}-10]] |
+| November | [[logs/monthly/{{year}}-11]] |
+| December | [[logs/monthly/{{year}}-12]] |
 
 ---
 

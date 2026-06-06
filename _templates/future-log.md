@@ -1,46 +1,46 @@
-# Future Log — {{ano}}
+# Future Log — {{year}}
 
-> Eventos e tarefas que ainda não têm mês certo ou estão a 2+ meses de distância.
-> Quando o mês chegar, migre para o [[logs/monthly/{{ano}}-MM|Log Mensal]] correspondente.
-
----
-
-## Janeiro
-- 
-
-## Fevereiro
-- 
-
-## Março
-- 
-
-## Abril
-- 
-
-## Maio
-- 
-
-## Junho
-- 
-
-## Julho
-- 
-
-## Agosto
-- 
-
-## Setembro
-- 
-
-## Outubro
-- 
-
-## Novembro
-- 
-
-## Dezembro
-- 
+> Events and tasks without a defined month, or more than one month away.
+> At the start of each month, migrate what's relevant to the Monthly Log.
 
 ---
 
-*← [[INDEX|Dashboard]]*
+## January
+-
+
+## February
+-
+
+## March
+-
+
+## April
+-
+
+## May
+-
+
+## June
+-
+
+## July
+-
+
+## August
+-
+
+## September
+-
+
+## October
+-
+
+## November
+-
+
+## December
+-
+
+---
+
+*← [[../../INDEX|Dashboard]]*

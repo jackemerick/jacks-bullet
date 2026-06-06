@@ -1,48 +1,47 @@
-# Projeto — {{nome-do-projeto}}
+# Project — {{project-name}}
 
-**Status:** `Ativo` | `Pausado` | `Concluído` | `Cancelado`
-**Início:** {{data-inicio}}
-**Deadline:** {{deadline}} *(ou — se não tiver)*
-**Log Mensal:** [[logs/monthly/{{ano}}-{{mes}}|{{mes-nome}} {{ano}}]]
-
----
-
-## Descrição
-
-> O que é este projeto? Uma linha.
+**Status:** `Active` | `Paused` | `Done` | `Cancelled`
+**Started:** {{date}}
+**Deadline:** —
 
 ---
 
-## Objetivo
+## Description
 
-> Que problema precisa ser resolvido? Por que este projeto existe?
+> What is this project? One line.
 
 ---
 
-## Tarefas em Execução
+## Goal
 
-> Estas aparecem nos logs diários. Mantenha curto — máximo 5 tarefas por vez.
+> What problem needs to be solved? Why does this project exist?
 
-- [ ] 
-- [ ] 
+---
+
+## Active Tasks
+
+> These appear in daily logs. Max 5 tasks at a time.
+
+- [ ]
+- [ ]
 
 ---
 
 ## Backlog
 
-> Tudo que você pensa que pode virar tarefa futura. Sem compromisso.
+> Everything you think could become a future task. No commitment.
 
-- [ ] 
-- [ ] 
-
----
-
-## Notas e Contexto
-
-> Decisões tomadas, links, referências, anotações importantes.
-
-- 
+- [ ]
+- [ ]
 
 ---
 
-*← [[INDEX|Dashboard]]*
+## Notes & Context
+
+> Decisions made, links, references, important notes.
+
+-
+
+---
+
+*← [[../INDEX|Dashboard]]*
